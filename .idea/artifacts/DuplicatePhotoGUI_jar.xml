@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="DuplicatePhotoGUI:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/DuplicatePhotoGUI_jar</output-path>
+    <root id="archive" name="DuplicatePhotoGUI.jar">
+      <element id="module-output" name="DuplicatePhotoGUI" />
+      <element id="module-test-output" name="DuplicatePhotoGUI" />
+    </root>
+  </artifact>
+</component>
